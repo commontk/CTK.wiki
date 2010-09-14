@@ -1,6 +1,6 @@
 Welcome to the CTK wiki!
 
-See http://www.commontk.org for the full project description and wiki.
+See "http://www.commontk.org":http://www.commontk.org for the full project description and wiki.
 
 Dashboard: "http://my.cdash.org/index.php?project=CTK":http://my.cdash.org/index.php?project=CTK
 
