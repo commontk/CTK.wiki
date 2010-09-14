@@ -1,5 +1,7 @@
 Welcome to the CTK wiki!
 
+See http://www.commontk.org for the full project description and wiki.
+
 Dashboard: "http://my.cdash.org/index.php?project=CTK":http://my.cdash.org/index.php?project=CTK
 
 License header to insert at the top of your source files. See below.
