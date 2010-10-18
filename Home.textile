@@ -11,7 +11,7 @@ License header to insert at the top of your source files. See below.
 
   Library:   CTK
 
-  Copyright (c) 2010  [Organization Name]
+  Copyright (c)  [Organization Name]
 
   Licensed under the Apache License, Version 2.0 (the "License");
   you may not use this file except in compliance with the License.
