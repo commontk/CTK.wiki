@@ -1,3 +1,5 @@
+*{font-size:large;color:red}This page has moved to [[http://www.commontk.org/index.php/Documentation/PluginFramework_DesignDoc]]*
+
 *{font-size:large;color:red}Attention: This document is unfinished!*
 
 h3. Contents
