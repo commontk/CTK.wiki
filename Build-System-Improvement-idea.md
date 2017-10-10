@@ -1,0 +1,1 @@
+* We should check the version and required build options of injected external projects. (previously captured in [#77](https://github.com/commontk/CTK/issues/77)) 
