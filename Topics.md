@@ -1,5 +1,3 @@
-# Topics
-
 This page provides an overview of various topics related to the CTK (Common Toolkit) project. Each topic is accompanied by a brief description and links to visit pages where you will find more extensive information, examples, and additional resources.
 
 ## DICOM
