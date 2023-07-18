@@ -34,7 +34,7 @@ The release is named according to the `YYYY.0M.0D.MICRO` date-based versioning s
 1. Tag the release:
 
     ```bash
-    git tag --sign -m "CTK ${release_tag}" ${release_tag} master
+    git tag --sign -m "CTK ${release_tag}" ${release_tag} ${release_commit}
     ```
 
     _We recommend using a [GPG signing key][gpg-signing-key] to sign the tag._
