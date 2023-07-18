@@ -24,9 +24,10 @@ The release is named according to the `YYYY.0M.0D.MICRO` date-based versioning s
 1. Set the next release tag in the format `YYYY.0M.0D`:
 
     ```bash
-    release_commit=HEAD
-    release_tag=${git log  --format=%cs ${release_commit} | head -n 1 | tr "-" "."}
-    
+    release_commit=HEAD && \
+    release_tag=$(git log  --format=%cs ${release_commit} | head -n 1 | tr "-" ".") && \
+    echo "release_tag [${release_tag}]"
+
     # If creating a patch release, append `.N` with `N >= 1`
     ```
 
